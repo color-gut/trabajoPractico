@@ -1,0 +1,12 @@
+#Archivos de entorno y contraseñas
+.env
+config-bd.env
+
+#Dependencias
+node_modules/
+
+# Archivos de registros
+*.log
+
+# Archivos del sistema
+.DS_store
